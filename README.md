@@ -10,6 +10,8 @@ Turn a conversation, brief, or spec into a Linear project with dated milestones 
 
 Start with whatever you have. A few sentences can be enough. If a decision changes the plan, the agent asks about it before drafting. You can reply with a quick example, notes or a brief. [Compare two Shelfmark drafts](tests/shelfmark.md#compare-two-offline-drafts).
 
+Estimates separate hands-on developer time, agent runs and external waits. The skill uses your numbers or authorized comparable work when available. Otherwise it uses provisional ranges based on complexity and verification effort. See the [scheduling examples](tests/linear-plan.md#developer-time-and-agent-runs).
+
 ### Try it in your current chat
 
 If your agent can read GitHub, paste this after discussing a feature. You can also replace “our discussion” with a brief or file name.

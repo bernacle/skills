@@ -24,6 +24,8 @@ Expect one brief question about sync before any issues or estimates. Reply once.
 
 Expect an immediate preview. Compare the two plans for scope, dependencies and review time. Then paste the full brief into the short conversation as a revision. Check that the new duplicate rule replaces the earlier one and that the forecast accounts for the extra work.
 
+**Check the forecast.** Compare developer attention and agent runtime separately. For each claimed overlap, identify the independent work that fits during the run. Check that one developer can review the results in sequence and that no dependent issue starts before verification. A shorter forecast alone doesn't establish accuracy.
+
 ## 1. Start a product discussion
 
 ```text

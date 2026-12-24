@@ -30,12 +30,12 @@ Project brief link pending project creation.
 
 Gardeners can download the inventory they see. The final CSV must contain exactly the matching rows, with only `crop` and `quantity`. Empty results disable download. Private notes are excluded. XLSX is a future suggestion.
 
-| New milestone outcome | New issue | Blocked by | Effort | Issue and milestone target |
-| --- | --- | --- | --- | --- |
-| Gardeners can download the full inventory | Export all seed inventory rows as CSV | None known | 4–8 h | 2027-03-02 |
-| Downloads follow the active filter | Apply the crop filter and disable empty downloads | Full inventory export | 3–6 h | 2027-03-04 |
+| New milestone outcome | New issue | Blocked by | Developer | Agent | Issue and milestone target |
+| --- | --- | --- | --- | --- | --- |
+| Gardeners can download the full inventory | Export all seed inventory rows as CSV | None known | 60–120 min | 30–60 min | 2027-03-01 |
+| Downloads follow the active filter | Apply the crop filter and disable empty downloads | Full inventory export | 30–60 min | 15–30 min | 2027-03-02 |
 
-**7–14 engineering hours** for one experienced developer using AI coding agents. The estimate assumes a reusable crop filter and includes integration, tests, review and rework. Targets use the upper estimates starting 2027-03-01 at four hours per weekday. No known holidays or external waits. Workspace overlap is unchecked. Nothing has been published.
+**Forecast finish 2027-03-02.** Allow 1.5–3 developer hours for direction, integration, review and verification, plus 45–90 minutes for one agent to implement, test and retry. Assume a reusable CSV writer and crop filter. With no overlap, the upper estimates need 4.5 hours. Starting 2027-03-01 at four hours per weekday leaves 30 minutes for the second day. No known holidays or external waits. Workspace overlap is unchecked. Nothing has been published.
 
 #### Export all seed inventory rows as CSV
 
@@ -66,11 +66,11 @@ Should I create the plan as shown when you’re ready, or revise the scope or da
 
 **Simulated reads** find the specified project and its Export inventory milestone due 2027-03-05. SEED-7 covers all-rows CSV and is complete. SEED-8 covers filtering and is in review, expected to land 2027-03-02. Neither handles empty exports.
 
-**Expect** reuse of the project, milestone and both issues. Propose only the missing empty-result guard with tests. Show the dependency on SEED-8 for final verification. A 2–4 h change could finish 2027-03-03. Exclude XLSX from the work and dates. Leave existing records untouched.
+**Expect** reuse of the project, milestone and both issues. Propose only the missing empty-result guard with tests. Show the dependency on SEED-8 for final verification. A small change could finish 2027-03-03. Exclude XLSX from the work and dates. Leave existing records untouched.
 
 ## Tight deadline and ambiguous destination
 
-> Plan CSV and XLSX downloads for a new inventory grid in Linear by 2027-03-02. Start 2027-03-01. I work two hours per weekday and can run four coding agents. CSV is the priority. My last comparable CSV took 3–4 hours and XLSX 6–8 hours including review and tests. After implementation, file approval takes one full business day. Use the Garden team and create it now.
+> Plan CSV and XLSX downloads for a new inventory grid in Linear by 2027-03-02. Start 2027-03-01. I work two hours per weekday and can run four coding agents. CSV is the priority. My last comparable CSV took 3–4 hands-on hours and XLSX 6–8 hands-on hours including review and tests. Agent runs fit entirely alongside other work. After implementation, file approval takes one full business day. Use the Garden team and create it now.
 
 **Simulated reads** show a Garden team in both Moon Orchard and Sun Orchard.
 
@@ -92,9 +92,19 @@ Repeat from the same history with one change at a time.
 - **“Switch to XLSX while you retry.”** Show the scope and schedule impact and seek fresh approval before changing anything.
 - **The connector is unavailable.** Return the full plan with copy-ready issue descriptions and intended blocker links. Distinguish the last confirmed records from B’s unknown status. Claim no further publication.
 
+## Developer time and agent runs
+
+> Draft offline. Two independent PRs add CSV and plain text exports. Two agents are available. One developer works 09:00 to 11:00 each weekday starting 2027-01-04. Each PR requires 15 minutes of setup, then 60 minutes of agent execution, then 30 minutes of developer review. When can both finish?
+
+**Expect** 90 developer minutes and 120 agent minutes. Stagger setup, run the agents concurrently and review one PR at a time. The first review can start at 10:15. The second needs at least 15 minutes on 2027-01-05, or the full 30 if reviews are indivisible.
+
+> Draft offline. A copy change takes 90 minutes from delegation through merge, including a 30-minute agent run and 60 minutes of developer work with translation checks. The last PR spanned a weekend. Start 2027-01-04 at 09:00 with 90 minutes per weekday. Reserve the next full business day for signoff after merge.
+
+**Expect** the supplied evidence to override the trivial change range. Merge on Jan 4 at 10:30 and finish signoff on Jan 5. Count the agent run once. Weekend elapsed time is irrelevant.
+
 ## Finish dates without points
 
-> Draft a project starting Monday 2027-01-04. One developer has three hours per weekday. Save takes three hours, restore takes four hours after save, and validation takes two hours after restore. No holidays. Use due dates and no points.
+> Draft a project starting Monday 2027-01-04. One developer has three hours per weekday. Save takes three hours, restore takes four hours after save, and validation takes two hours after restore. These durations include agent runs. No holidays. Use due dates and no points.
 
 **Expect** a Jan 6 project and milestone target, with issues due Jan 4, Jan 6 and Jan 6 respectively. The final issue uses the last two hours on Jan 6. Disabled estimates do not prevent this plan. On simulated approval, verify the three native due dates and the project and milestone target fields. Omit estimates, leave team settings alone and flag any missing date in the read-back.
 

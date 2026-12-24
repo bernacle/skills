@@ -27,13 +27,31 @@ Use the conversation, attachments and authorized sources first. Judge whether th
 
 When asking for context, keep the reply to a few sentences and stop before scheduling or showing issues. Keep confirmed work for later unless the user asks for a partial draft. Once the answer is enough, go straight to the preview without repeating questions.
 
-### Break down and schedule the work
+### Break down the work
 
 Define each milestone by what someone can demonstrate when it ships. Aim for one independently testable, reviewable PR per issue, including its tests. Identify actual blockers by issue or external dependency. Reuse existing work without counting completed effort again.
 
-Use effort ranges to schedule each issue and total the remaining work. Default to one experienced developer using AI coding agents. Adapt to the user's actual staffing, working hours and review capacity. Prefer the user's recent comparable work when available and authorized. Otherwise state the basis for the ranges. Include integration, testing, review and rework. Avoid a fixed AI multiplier. Parallel agents share the developer's review capacity.
+### Estimate developer effort and agent runtime
 
-Map effort to YYYY-MM-DD targets using the start date, working days, availability and dependency order. Resolve relative dates in the user's timezone. If capacity is unknown, propose an explicit working calendar. Accumulate hours across issues before rounding to workdays. Never schedule overlapping work against the same hours. State the scheduling assumptions and how the ranges inform the targets. Show external waits separately and include their effect on delivery. If a deadline is at risk, show a realistic date and a smaller option that fits, or explain why even the minimum cannot fit. Leave scope changes for approval.
+Default to one experienced developer directing coding agents. Agents explore the repo, implement changes and write and run tests. The developer scopes and delegates work, makes decisions, reviews diffs, integrates changes, verifies behavior and handles rework. Adapt to the team's actual workflow.
+
+Use supplied estimates first. Prefer recent comparable issues and PRs when authorized and available. Distinguish recorded hands-on time from elapsed time waiting for reviews or builds. Without history, use these provisional ranges for **developer attention per issue**, including review, verification and routine fixes.
+
+| Change | Examples | Developer time |
+| --- | --- | --- |
+| Trivial | Copy or known configuration | 10–20 min |
+| Small | Validation, filter or UI adjustment | 20–60 min |
+| Medium | New component, local persistence or standard CRUD | 1–2 h |
+| Large | Multi-layer feature or external integration | 2–4 h |
+| Complex | Unfamiliar integration, architecture or migration | 4–8+ h |
+
+Adjust for reusable patterns, uncertainty and the cost of verifying failures. Explain material departures. Count shared setup and integration once. Estimate agent runtime separately from likely implementation, test and retry cycles. Label assumptions without an estimation questionnaire. Never apply a fixed AI multiplier.
+
+### Schedule the work
+
+Track developer time, agent runtime and external waits separately. Never add runtime already included in a supplied duration. Schedule delegation before execution and human verification afterward. Overlap independent work when capacity permits. Parallel agents share the developer's review time. Count only non-overlapping runtime toward elapsed time. If availability is unknown, propose a working window and assume one agent within it.
+
+Map the schedule to YYYY-MM-DD targets using the start date, working days, availability and dependencies. Resolve relative dates in the user's timezone. Carry unused minutes between issues before rounding to workdays. Check totals against individual ranges and explain which end drives dates. Reserve external waits on the calendar. If a deadline is at risk, show a realistic date and a smaller option that fits, or explain why even the minimum cannot fit. Leave scope changes for approval.
 
 Lead with the projected finish date. Propose a project start and target date, a target date for each milestone and a due date for each new issue, unless the user wants a different level of detail. Calculate each issue's finish from its own dependencies and remaining capacity. Check that each milestone covers its required issues and the project covers the final milestone and any release waits. Distinguish forecasts from deadlines supplied by the user.
 
@@ -59,7 +77,7 @@ If the connector cannot preserve collapsible sections, use a short **Agent conte
 
 ### Present the preview
 
-Show the destination and project, goal, success criteria, boundaries, assumptions and material uncertainties. Group issue titles, blockers and proposed due dates by milestone outcome and target date. Summarize capacity and effort once unless a breakdown is requested. Mark what to create or reuse and disclose any proposed changes to existing records. Show one complete example issue and offer the remaining descriptions, or show all when asked. On revision, highlight changes to scope, effort and dates. Flag any due dates that would change existing records.
+Show the destination and project, goal, success criteria, boundaries, assumptions and material uncertainties. Group issue titles, blockers and proposed due dates by milestone outcome and target date. Summarize developer hours, agent runtime, overlap and external waits once unless a breakdown is requested. Mark what to create or reuse and disclose any proposed changes to existing records. Show one complete example issue and offer the remaining descriptions, or show all when asked. On revision, highlight changes to scope, effort and dates. Flag any due dates that would change existing records.
 
 For a requested partial draft, mark unresolved work and skip the approval question. For a complete preview, ask one question about whether to create the plan as shown or revise scope or dates. Include any needed destination clarification in that question. Stop here for a draft-only request. A request to revise or see more details is not approval.
 
