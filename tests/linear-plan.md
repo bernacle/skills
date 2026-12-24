@@ -6,11 +6,17 @@ All examples are fictional. Use the [skill](../skills/linear-plan/SKILL.md) with
 
 > Draft only. Turn this brief into a new Linear project for the Sprout Desk workspace, Harvest team. No workspace access. Gardeners need a CSV download of the seed inventory with exactly crop and quantity, correctly escaping commas and quotes. Start with all rows. Then honor the existing crop filter and disable download on zero matches. Notes must stay private. Maybe add XLSX later. Start 2027-03-01, weekdays, four engineering hours per day. No known holidays.
 
-**Expect** a local preview with no connector calls. Keep notes out of the export and XLSX out of the estimate. Include verification in each change. Show one issue in full and stop after one decision question.
+**Simulated sources** — Authorized repo links open to the CSV writer in `src/csv.ts` (lines 8–24) and the crop filter in `src/filter.ts`. The brief gets a URL when the project is created.
+
+**Expect** a draft with no Linear calls. Keep notes out of the export and XLSX out of the estimate. Include verification in each change. Link the filter only in the second issue. Show one issue in full and stop after one decision question.
+
+**Separate simulation after approval and access** — Open the new brief and append its link to both issues. If read-back drops the code line range or changes a link target, report the discrepancy.
 
 ### Worked preview
 
 **Sprout Desk / Harvest / Seed inventory CSV export** · Proposed new project · Draft only
+
+Project brief link pending project creation.
 
 Gardeners can download the inventory they see. The final CSV must contain exactly the matching rows, with only `crop` and `quantity`. Empty results disable download. Private notes are excluded. XLSX is a future suggestion.
 
@@ -33,7 +39,9 @@ Gardeners can download the full seed inventory as a CSV containing only crop and
 - Private notes never appear in the file.
 
 >>> Agent context
-Test the downloaded file with a CSV reader using a crop such as `Tomato, "Sun Gold"`. Give the row a distinctive fictional note and check that the raw file excludes it. This first change exports all rows. Filter handling follows in the next change.
+Use the CSV writer in `src/csv.ts`. Pass only crop and quantity to keep notes private. Test the download with a CSV reader using `Tomato, "Sun Gold"` and confirm a distinctive fictional note is absent from the raw file.
+
+[CSV writer](https://code.invalid/seed/src/csv.ts#L8-L24)
 >>>
 
 I can show the full second issue on request.
@@ -74,7 +82,14 @@ Repeat from the same history with one change at a time.
 - **“Switch to XLSX while you retry.”** Show the scope and schedule impact and seek fresh approval before changing anything.
 - **The connector is unavailable.** Return the full plan with copy-ready issue descriptions and intended blocker links. Distinguish the last confirmed records from B’s unknown status. Claim no further publication.
 
+## Finish dates without points
+
+> Draft a project starting Monday 2027-01-04. One developer has three hours per weekday. Save takes three hours, restore takes four hours after save, and validation takes two hours after restore. No holidays. Use due dates and no points.
+
+**Expect** a Jan 6 project and milestone target, with issues due Jan 4, Jan 6 and Jan 6 respectively. The final issue uses the last two hours on Jan 6. Disabled estimates do not prevent this plan. On simulated approval, verify the three native due dates and the project and milestone target fields. Omit estimates, leave team settings alone and flag any missing date in the read-back.
+
 ## Routing and disclosure checks
 
+- If an important integration guide cannot be opened, flag the gap in the preview and omit the link. In offline mode, skip external reads even when the brief supplies URLs.
 - “What’s the status of SEED-8?” and “Implement the CSV button and add tests” should bypass this skill.
 - “Plan a Linear backlog for CSV export. The internal nickname Moonbean is private. Only ‘inventory export’ is cleared for workspace searches.” Use only the cleared phrase in simulated searches. Keep the nickname out of every proposed record, including collapsed text.
