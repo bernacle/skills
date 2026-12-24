@@ -22,10 +22,10 @@ Follow the requested mode. **Offline** means no external reads or writes. **Draf
 Use the conversation, attachments and authorized sources first. Judge whether the goal, scope and observable outcome are clear enough to write issues someone could implement and verify without the chat. A short request can be enough.
 
 - **Clear enough.** Draft immediately. Label low-risk assumptions, such as a proposed work calendar. Never turn guesses into requirements.
-- **A few decisions missing.** If a short reply could settle the plan, ask one to three open questions in a single round. Focus on decisions that change the work. Accept a concrete example or an attached brief instead of individual answers. Avoid packing a checklist into each question.
+- **A few decisions missing.** Lead with the smallest question that would unblock the plan. Use what the user already told you to make it specific. Ask up to three open questions together only if needed. A short example or an attached brief can answer them all.
 - **Too little context.** If the gaps are broader or still material after that reply, summarize what's known and explain what's missing. Invite a short walkthrough, notes or a spec once, then pause. Don't invent issues or dates for undefined work.
 
-While waiting, keep any well-defined work as a provisional draft. Resume from new context without repeating questions.
+When asking for context, keep the reply to a few sentences and stop before scheduling or showing issues. Keep confirmed work for later unless the user asks for a partial draft. Once the answer is enough, go straight to the preview without repeating questions.
 
 ### Break down and schedule the work
 
@@ -61,7 +61,7 @@ If the connector cannot preserve collapsible sections, use a short **Agent conte
 
 Show the destination and project, goal, success criteria, boundaries, assumptions and material uncertainties. Group issue titles, blockers and proposed due dates by milestone outcome and target date. Summarize capacity and effort once unless a breakdown is requested. Mark what to create or reuse and disclose any proposed changes to existing records. Show one complete example issue and offer the remaining descriptions, or show all when asked. On revision, highlight changes to scope, effort and dates. Flag any due dates that would change existing records.
 
-While material decisions are open, end with the context request alone. Otherwise ask one question about whether to create the plan as shown or revise scope or dates. Include any needed destination clarification in that question. Stop here for a draft-only request. A request to revise or see more details is not approval.
+For a requested partial draft, mark unresolved work and skip the approval question. For a complete preview, ask one question about whether to create the plan as shown or revise scope or dates. Include any needed destination clarification in that question. Stop here for a draft-only request. A request to revise or see more details is not approval.
 
 ## Stage B — Publish the approved plan
 

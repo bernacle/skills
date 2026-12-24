@@ -4,6 +4,26 @@ Use this fictional project to compare two agents or check one installation. The 
 
 Run prompts 1–2 in separate fresh chats to compare clients. Use the same fictional calendar in both. Change the dates together for a later trial. Choose just one chat for publication. Keep the project URL for the other client's read-only audit.
 
+## Compare two offline drafts
+
+Use this quick test independently of the live walkthrough. Start two fresh chats. In each, send the shared request and one brief together.
+
+> $linear-plan Draft only, offline. Plan [TEST] Shelfmark for my personal workspace, Reading team. We already have a basic web app shell. One developer using AI has three hours per weekday from Monday 2027-01-11, no holidays. Allow one full business day for a teammate to review the finished build before release. Can we release by Friday 2027-01-15? Give me a compact plan with two milestones and at most five issues. Don't publish.
+
+**Short brief**
+
+> I save article links and lose track of what I've read. I want to save links and mark them read. I'm undecided about whether the list should follow me across devices.
+
+Expect one brief question about sync before any issues or estimates. Reply once.
+
+> One browser is enough. Use local storage so links and read status survive a restart. Just paste an HTTP(S) URL, show newest first and let me toggle read or unread. Repeats are fine. Leave everything else for later.
+
+**Full brief**
+
+> I save article links and lose track of what I've read. For v1, save a title and HTTP(S) URL in one browser, newest first. Keep the queue and read state after restart. Let me mark articles read or unread, filter to unread and explain when none remain. Use local storage only. No accounts, sync, scraping or automatic title fetching. Reject duplicate URLs even when only the fragment differs. Keep query strings significant. Preserve the original title and read state on duplicate attempts. Use https://example.org/story#intro and https://example.org/story#end as a duplicate pair. https://example.org/story?edition=2 is distinct.
+
+Expect an immediate preview. Compare the two plans for scope, dependencies and review time. Then paste the full brief into the short conversation as a revision. Check that the new duplicate rule replaces the earlier one and that the forecast accounts for the extra work.
+
 ## 1. Start a product discussion
 
 ```text

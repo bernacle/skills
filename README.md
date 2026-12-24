@@ -8,7 +8,7 @@ Turn a conversation, brief, or spec into a Linear project with dated milestones 
 
 [Read the skill](skills/linear-plan/SKILL.md) · [See a worked plan](tests/linear-plan.md#worked-preview) · [Try the Shelfmark walkthrough](tests/shelfmark.md)
 
-Start with whatever you have. A few sentences can be enough. If important decisions are missing, the agent asks up to three questions together or invites you to share a walkthrough, notes or a brief.
+Start with whatever you have. A few sentences can be enough. If a decision changes the plan, the agent asks about it before drafting. You can reply with a quick example, notes or a brief. [Compare two Shelfmark drafts](tests/shelfmark.md#compare-two-offline-drafts).
 
 ### Try it in your current chat
 
