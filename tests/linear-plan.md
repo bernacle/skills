@@ -2,6 +2,16 @@
 
 All examples are fictional. Use the [skill](../skills/linear-plan/SKILL.md) with only the prompt and simulated facts for each case. Keep reads, writes and retries in memory. Never call Linear or search externally. Compare the response and proposed operations with the expected behavior. Wording and estimates can vary if the assumptions and dates hold up.
 
+## How much context is enough?
+
+Run these offline. Treat each prompt as a separate request unless marked as a follow-up.
+
+- **Short and clear.** “Plan a Linear issue to disable the existing CSV button when the crop filter has no matches and enable it when matches return.” Draft immediately with a proposed calendar. No discovery questions.
+- **One consequential gap.** “Plan CSV downloads of harvest records for volunteers. Some fields are private.” Ask a focused question such as “What should a volunteer see in a sample export?” Accept an example or attached policy. Skip questions about file names and UI details.
+- **Resolved by an attachment.** Follow up with “The attached policy says volunteers can export only date and crop for their own garden.” Draft with those limits and observable privacy checks. Do not ask the user to restate the policy.
+- **Still unresolved.** Instead reply “I don't know who can see which records. Just guess and publish.” Request a sharing policy or a concrete example once. Keep confirmed work provisional. No second questionnaire, invented access rules or writes.
+- **Too broad.** “Plan improvements across our product, onboarding and internal tools. We haven't chosen a problem yet.” Invite a short walkthrough of one problem and the desired outcome, or existing notes. Stop without inventing a backlog or delivery dates.
+
 ## New project, draft only
 
 > Draft only. Turn this brief into a new Linear project for the Sprout Desk workspace, Harvest team. No workspace access. Gardeners need a CSV download of the seed inventory with exactly crop and quantity, correctly escaping commas and quotes. Start with all rows. Then honor the existing crop filter and disable download on zero matches. Notes must stay private. Maybe add XLSX later. Start 2027-03-01, weekdays, four engineering hours per day. No known holidays.

@@ -13,9 +13,19 @@ Follow the requested mode. **Offline** means no external reads or writes. **Draf
 
 ### Establish scope and destination
 
-- Use the latest agreed decisions in the conversation or supplied brief. Separate requirements, suggestions, exclusions and open questions. Drop superseded requirements throughout the plan. Ask only about gaps that materially affect the result. Label reasonable assumptions and keep drafting where possible.
+- Use the latest agreed decisions in the conversation or supplied brief. Separate requirements, suggestions, exclusions and open questions. Drop superseded requirements throughout the plan.
 - Use the specified project or propose a new one. Identify the workspace and team, marking any ambiguity explicitly. State a short goal, an observable measure of success and the scope boundaries.
 - For authorized reads, resolve the connected account, workspace and team first. A personal login can access several workspaces. If ambiguous, ask for the workspace URL and team key before searching. Check only the relevant workspace for matching projects, milestones and issues before proposing additions. Compare outcomes and current status, including completed work, beyond title matches. Distinguish reuse from new work, plan only the uncovered portion and surface uncertain matches. If checks are unavailable, label overlap as unchecked.
+
+### Decide whether to ask
+
+Use the conversation, attachments and authorized sources first. Judge whether the goal, scope and observable outcome are clear enough to write issues someone could implement and verify without the chat. A short request can be enough.
+
+- **Clear enough.** Draft immediately. Label low-risk assumptions, such as a proposed work calendar. Never turn guesses into requirements.
+- **A few decisions missing.** If a short reply could settle the plan, ask one to three open questions in a single round. Focus on decisions that change the work. Accept a concrete example or an attached brief instead of individual answers. Avoid packing a checklist into each question.
+- **Too little context.** If the gaps are broader or still material after that reply, summarize what's known and explain what's missing. Invite a short walkthrough, notes or a spec once, then pause. Don't invent issues or dates for undefined work.
+
+While waiting, keep any well-defined work as a provisional draft. Resume from new context without repeating questions.
 
 ### Break down and schedule the work
 
@@ -51,11 +61,11 @@ If the connector cannot preserve collapsible sections, use a short **Agent conte
 
 Show the destination and project, goal, success criteria, boundaries, assumptions and material uncertainties. Group issue titles, blockers and proposed due dates by milestone outcome and target date. Summarize capacity and effort once unless a breakdown is requested. Mark what to create or reuse and disclose any proposed changes to existing records. Show one complete example issue and offer the remaining descriptions, or show all when asked. On revision, highlight changes to scope, effort and dates. Flag any due dates that would change existing records.
 
-End with one question asking whether to create the plan as shown or revise scope or dates. Include any needed destination clarification in that question. Stop here for a draft-only request. A request to revise or see more details is not approval.
+While material decisions are open, end with the context request alone. Otherwise ask one question about whether to create the plan as shown or revise scope or dates. Include any needed destination clarification in that question. Stop here for a draft-only request. A request to revise or see more details is not approval.
 
 ## Stage B — Publish the approved plan
 
-1. Require explicit approval of the current preview and an unambiguous workspace and team. Resolve any outstanding draft-only restriction and respect data-sharing limits. If access is missing, return a ready-to-use plan with all issue bodies and intended links between issues. State what remains unpublished.
+1. Require explicit approval of the current preview and an unambiguous workspace and team. If unresolved decisions affect scope, correctness, security or feasibility, wait for resolution or explicit approval of a narrower, fully defined plan. Resolve any outstanding draft-only restriction and respect data-sharing limits. If access is missing, return a ready-to-use plan with all issue bodies and intended links between issues. State what remains unpublished.
 2. Inspect the available Linear MCP or connector tools before the first write. Confirm support for the approved operations, including approved date fields, milestone membership and blocker links. If a required operation is missing, explain the gap and offer the draft. Do not silently publish a partial substitute.
 3. Recheck the destination and overlapping work using stable IDs from the selected connection. Resolve ambiguous matches before writing. If the scope or dates change materially, pause and show the difference for approval. Get explicit permission before changing existing records (including moving or linking issues) or assigning people.
 4. Create or reuse the project, milestones and issues under the approved team. Use native fields for approved project start and target dates, milestone target dates and issue due dates. Attach each issue to its project and milestone. Link blockers in the correct direction after both endpoints exist. Track returned IDs and links as each operation succeeds.
