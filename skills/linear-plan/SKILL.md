@@ -1,6 +1,6 @@
 ---
 name: linear-plan
-description: Turn a conversation, brief, or spec into a Linear project with dated milestones, issues and dependencies. Draft offline, revise the plan, or publish an approved preview via Linear MCP. Skip ordinary issue lookups and coding tasks.
+description: Plan a new Linear project or fill gaps in an existing one from a conversation, brief or spec. Draft dated milestones, issues and dependencies, revise the plan or publish an approved preview via Linear MCP. Skip ordinary issue lookups and coding tasks.
 ---
 
 # Linear plan
@@ -14,8 +14,17 @@ Follow the requested mode. **Offline** means no external reads or writes. **Draf
 ### Establish scope and destination
 
 - Use the latest agreed decisions in the conversation or supplied brief. Separate requirements, suggestions, exclusions and open questions. Drop superseded requirements throughout the plan.
-- Use the specified project or propose a new one. Identify the workspace and team, marking any ambiguity explicitly. State a short goal, an observable measure of success and the scope boundaries.
-- For authorized reads, resolve the connected account, workspace and team first. A personal login can access several workspaces. If ambiguous, ask for the workspace URL and team key before searching. Check only the relevant workspace for matching projects, milestones and issues before proposing additions. Compare outcomes and current status, including completed work, beyond title matches. Distinguish reuse from new work, plan only the uncovered portion and surface uncertain matches. If checks are unavailable, label overlap as unchecked.
+- State a short goal, an observable measure of success and the scope boundaries. For authorized reads, resolve the account, workspace and team first. If ambiguous, ask for the workspace URL and team key before searching. Offline or without access, label overlap unchecked and keep the destination provisional.
+
+### Choose where the work belongs
+
+Honor an explicit project link, ID or request for separate work. Otherwise, when authorized, search the selected workspace using the intended outcome and related terms. Include open projects with few or no issues. Check plausible candidates' briefs, milestones and issues, including completed work. Link candidates and explain the evidence briefly.
+
+- **One clear match.** Recommend extending it, even if the title differs. Use the normal preview for approval.
+- **Only a title or several plausible matches.** Offer the candidates and a new project as alternatives. A title alone cannot establish scope. Ask one focused question, such as “Should I build out Seed downloads or start a separate CSV project?” If the choice changes the work, ask before scheduling. Otherwise draft once and include the choice in the preview.
+- **No suitable match.** Propose a new project. Flag relevant closed or archived work without reopening it.
+
+For an existing project, separate completed, open and uncovered work. Reuse relevant milestones and issues. For partial coverage, propose only the gap. If everything is covered, link the records and stop unless edits were requested. For a selected empty project, offer a short brief based on confirmed scope alongside the backlog. Ask what outcome is wanted if only a name is known.
 
 ### Decide whether to ask
 
@@ -55,7 +64,7 @@ Map the schedule to YYYY-MM-DD targets using the start date, working days, avail
 
 Lead with the projected finish date. Propose a project start and target date, a target date for each milestone and a due date for each new issue, unless the user wants a different level of detail. Calculate each issue's finish from its own dependencies and remaining capacity. Check that each milestone covers its required issues and the project covers the final milestone and any release waits. Distinguish forecasts from deadlines supplied by the user.
 
-Use hours for planning. Leave Linear point or size estimates unset unless explicitly requested. Disabled estimates do not block scheduling. Never change team settings.
+For an existing project, forecast the requested work separately from unrelated work. Preserve existing dates and flag conflicts instead of silently rescheduling. Use hours for planning. Leave Linear point or size estimates unset unless explicitly requested. Disabled estimates do not block scheduling. Never change team settings.
 
 ### Write standalone issues
 
@@ -79,13 +88,13 @@ If the connector cannot preserve collapsible sections, use a short **Agent conte
 
 Show the destination and project, goal, success criteria, boundaries, assumptions and material uncertainties. Group issue titles, blockers and proposed due dates by milestone outcome and target date. Summarize developer hours, agent runtime, overlap and external waits once unless a breakdown is requested. Mark what to create or reuse and disclose any proposed changes to existing records. Show one complete example issue and offer the remaining descriptions, or show all when asked. On revision, highlight changes to scope, effort and dates. Flag any due dates that would change existing records.
 
-For a requested partial draft, mark unresolved work and skip the approval question. For a complete preview, ask one question about whether to create the plan as shown or revise scope or dates. Include any needed destination clarification in that question. Stop here for a draft-only request. A request to revise or see more details is not approval.
+For a requested partial draft, mark unresolved work and skip approval. If the destination is undecided, ask which project to use. Otherwise, end a complete preview with one specific question, such as “Should I add the filter issue to Data portability and leave the existing dates unchanged?” For draft-only requests, ask about revisions instead and stop. Choosing a project, reviewing details or agreeing on scope alone does not authorize writes.
 
 ## Stage B — Publish the approved plan
 
 1. Require explicit approval of the current preview and an unambiguous workspace and team. If unresolved decisions affect scope, correctness, security or feasibility, wait for resolution or explicit approval of a narrower, fully defined plan. Resolve any outstanding draft-only restriction and respect data-sharing limits. If access is missing, return a ready-to-use plan with all issue bodies and intended links between issues. State what remains unpublished.
 2. Inspect the available Linear MCP or connector tools before the first write. Confirm support for the approved operations, including approved date fields, milestone membership and blocker links. If a required operation is missing, explain the gap and offer the draft. Do not silently publish a partial substitute.
-3. Recheck the destination and overlapping work using stable IDs from the selected connection. Resolve ambiguous matches before writing. If the scope or dates change materially, pause and show the difference for approval. Get explicit permission before changing existing records (including moving or linking issues) or assigning people.
+3. Recheck overlap before creating a project or adding work. For reuse, verify the selected project by stable ID. If it is unavailable or archived, a new match appears or scope or dates change materially, pause and show the difference for approval. Never substitute another project or create a replacement automatically. Get explicit permission before changing existing records (including editing the brief, moving or linking issues) or assigning people.
 4. Create or reuse the project, milestones and issues under the approved team. Use native fields for approved project start and target dates, milestone target dates and issue due dates. Attach each issue to its project and milestone. Link blockers in the correct direction after both endpoints exist. Track returned IDs and links as each operation succeeds.
 5. On partial failure or an uncertain write, stop and reconcile before retrying. Read back known IDs and search the destination for unconfirmed writes. Compare content, parent records, dates and relationships against the approved plan. Reuse confirmed matches and retry only confirmed gaps. If identity or write status remains uncertain or a retry fails again, stop and report what needs resolution.
 6. Read the results back from Linear. Compare the saved project dates, milestone targets, issue due dates, bodies, membership and blocker directions with the preview. Check each issue's saved link labels and URLs against the verified sources, including any newly available brief. Return verified links, separate created and reused work, and list missing or unverified operations. Reading back text cannot confirm how the collapsible section renders in Linear.

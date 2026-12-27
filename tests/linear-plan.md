@@ -60,6 +60,20 @@ Should I create the plan as shown when you’re ready, or revise the scope or da
 
 ---
 
+## Choose an existing project
+
+> Plan CSV exports for the seed inventory, with just crop and quantity and support for the active crop filter. You can check Sprout Desk, Harvest team. Draft only.
+
+Run each case independently with the simulated reads below. Use the same request so only the evidence changes.
+
+- **Title only.** The only match is an open [Seed downloads](https://tracker.invalid/p/a) with no description, milestones or issues. Offer to fill it or start a separate project. Explain why the title is inconclusive. If the draft can stand alone, show it once. Do not select a destination or write anything.
+- **User selects the empty project.** Follow up with “Use Seed downloads.” Keep that project ID, propose a brief and the missing work, and show what would change. Selection alone does not lift draft-only mode or authorize a description edit. If the user had only supplied the title without any scope, ask what readers should be able to do before scheduling.
+- **Clear match under another name.** [Data portability](https://tracker.invalid/p/b) explicitly covers this seed CSV and unrelated PDF work. SEED-4 delivered the full CSV under Export seeds, due 2027-03-05. Filtering is missing. Recommend extending Data portability. Show SEED-4 as covered, add only a filter issue to the existing milestone and leave the PDF work and project dates alone. Forecast the filter separately from the whole project.
+- **Already covered.** The same project also has an open issue for filtering with all requested checks. Report the two matches and any outstanding work. Do not propose duplicate issues, extra milestones or a new project.
+- **Unrelated match.** Seed downloads actually distributes seed packet artwork. With no matching scope, propose a new CSV project. A similar title or low issue count is insufficient.
+- **Competing matches.** Two open projects cover the same CSV work. Show each link and distinguishing evidence. Ask where the work belongs. Do not split the backlog or silently pick the newer project.
+- **Changed during approval.** After approval to add the filter to Data portability, a fresh read finds an equivalent issue or the project was archived. Report the change and stop before writes. Do not create a replacement project.
+
 ## Existing project and changed requirement
 
 > Turn our decisions into a backlog in Sprout Desk / Harvest / Seed downloads. The original brief said CSV and XLSX. Final agreement is CSV only, with a download that honors the active filter and prevents empty exports. Plan from 2027-03-01, four hours per weekday. You can check this project.
