@@ -12,7 +12,9 @@ Reusable workflows for coding agents. Each skill lives in its own directory, so 
 
 ## Try linear-plan
 
-After discussing a feature, paste this into a chat that can read GitHub. You can also replace “our discussion” with a brief or file name.
+Already installed? Type **`$linear-plan`** in Codex or **`/linear-plan`** in Claude Code. The skill picks up the current discussion, checks relevant progress and drafts what's left. If a decision is missing, it asks one short question. You review changes before anything is written to Linear.
+
+To try it without installing, paste this into a chat that can read GitHub. You can also replace “our discussion” with a brief or file name.
 
 ```text
 Use linear-plan from https://github.com/bernacle/skills to turn our discussion into a draft Linear project.
@@ -20,7 +22,6 @@ Use linear-plan from https://github.com/bernacle/skills to turn our discussion i
 
 If your agent cannot open the repository, attach [`SKILL.md`](skills/linear-plan/SKILL.md) to the chat. **Drafting works without a Linear connection.**
 
-- Start with a few sentences. If a missing decision changes the plan, the agent asks about it before drafting. You can reply with an example, notes or a brief.
 - Review the forecast, milestone targets and issue due dates. Estimates separate developer time, agent runs and external waits. They use supplied numbers or authorized comparable work when available, with provisional ranges as a fallback.
 - Each issue keeps acceptance checks and blockers visible. A collapsible **Agent context** section carries implementation notes and verified links relevant to that issue.
 
