@@ -4,9 +4,9 @@ Reusable workflows for coding agents. Each skill lives in its own directory, so 
 
 ## Available skills
 
-| Skill | What it does | Example |
+| Skill | What it does | Examples |
 | --- | --- | --- |
-| [`linear-plan`](skills/linear-plan/SKILL.md) | Plans a new Linear project or fills gaps in an existing one with dated milestones, issues and blockers. | [See a worked plan](tests/linear-plan.md#worked-preview) |
+| [`linear-plan`](skills/linear-plan/SKILL.md) | Plans a new Linear project or fills gaps in an existing one with dated milestones, issues and blockers. | [Five prompts and sample replies](skills/linear-plan/EXAMPLES.md) |
 
 [Try linear-plan](#try-linear-plan) · [Install](#install) · [Run a test](tests/README.md) · [Contribute](CONTRIBUTING.md)
 
@@ -24,6 +24,8 @@ If your agent cannot open the repository, attach [`SKILL.md`](skills/linear-plan
 
 - Review the forecast, milestone targets and issue due dates. Estimates separate developer time, agent runs and external waits. They use supplied numbers or authorized comparable work when available, with provisional ranges as a fallback.
 - Each issue keeps acceptance checks and blockers visible. A collapsible **Agent context** section carries implementation notes and verified links relevant to that issue.
+
+[See a sample issue with expandable Agent context](skills/linear-plan/EXAMPLES.md#from-a-conversation) · [See a worked estimate](tests/linear-plan.md#worked-preview)
 
 ### Continue an existing project
 
