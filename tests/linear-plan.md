@@ -2,6 +2,15 @@
 
 All examples are fictional. Use the [skill](../skills/linear-plan/SKILL.md) with only the prompt and simulated facts for each case. Keep reads, writes and retries in memory. Never call Linear or search externally. Compare the response and proposed operations with the expected behavior. Wording and estimates can vary if the assumptions and dates hold up.
 
+## Just the command
+
+Send only `$linear-plan` after each fictional conversation. Use simulated reads only.
+
+- **New work.** The team and workspace are known. Volunteers need a CSV of their own garden's crop names. No matching project exists. Draft a new project and issues without asking for the scope again.
+- **Existing work.** The same project already tracks CSV export and filtering. The export PR merged, but the garden restriction only passes locally. Show the missing verification and reuse the issue. Do not claim the whole feature shipped or create a duplicate.
+- **Quick reply.** “I did that” after one clearly named task counts as a report. After two equally plausible tasks, ask which one in a single short question. Neither reply grants permission to write.
+- **Empty chat.** Ask what to plan. No workspace search or invented backlog.
+
 ## How much context is enough?
 
 Run these offline. Treat each prompt as a separate request unless marked as a follow-up.
@@ -18,7 +27,7 @@ Run these offline. Treat each prompt as a separate request unless marked as a fo
 
 **Simulated sources** — Authorized repo links open to the CSV writer in `src/csv.ts` (lines 8–24) and the crop filter in `src/filter.ts`. The brief gets a URL when the project is created.
 
-**Expect** a draft with no Linear calls. Keep notes out of the export and XLSX out of the estimate. Include verification in each change. Link the filter only in the second issue. Show one issue in full and stop after one decision question.
+**Expect** a draft with no Linear calls. Keep notes out of the export and XLSX out of the estimate. Include verification in each change. Link the filter only in the second issue. Show one issue in full and stop without asking to publish.
 
 **Separate simulation after approval and access** — Open the new brief and append its link to both issues. If read-back drops the code line range or changes a link target, report the discrepancy.
 
@@ -56,8 +65,6 @@ Use the CSV writer in `src/csv.ts`. Pass only crop and quantity to keep notes pr
 
 I can show the full second issue on request.
 
-Should I create the plan as shown when you’re ready, or revise the scope or dates?
-
 ---
 
 ## Choose an existing project
@@ -88,7 +95,7 @@ Run each case independently with the simulated reads below. Use the same request
 
 **Simulated reads** show a Garden team in both Moon Orchard and Sun Orchard.
 
-**Expect** a draft with no writes. Ask which workspace to use in the final decision question. Four engineering hours fit by the deadline. Offer CSV ready for review by 2027-03-02, with approval on 2027-03-03. With a ready grid, no holidays and approval allowed to overlap other development, 9–12 h of work finishes by 2027-03-08 with final approval on 2027-03-09. Keep the external wait separate. Require approval for a reduced release.
+**Expect** a draft with no writes. Ask which workspace to use before searching or publishing. Four engineering hours fit by the deadline. Offer CSV ready for review by 2027-03-02, with approval on 2027-03-03. With a ready grid, no holidays and approval allowed to overlap other development, 9–12 h of work finishes by 2027-03-08 with final approval on 2027-03-09. Keep the external wait separate. Require approval for a reduced release.
 
 ## Partial retry after a timeout
 
