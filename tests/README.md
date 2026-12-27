@@ -24,6 +24,7 @@ The agent should now draft the work with checks for both restrictions. It should
 | What changed | What to try |
 | --- | --- |
 | Clarifying questions | [Short and complete Shelfmark briefs](shelfmark.md#compare-two-offline-drafts) in separate chats |
+| Project reuse | [Choose an existing project](linear-plan.md#choose-an-existing-project) with an empty, partial or ambiguous match |
 | Issue writing | [Worked CSV preview](linear-plan.md#worked-preview), including visible acceptance checks and relevant sources |
 | Scheduling | [Developer time and agent runs](linear-plan.md#developer-time-and-agent-runs), including overlapping work and review capacity |
 | Publishing or retries | [Simulated timeout](linear-plan.md#partial-retry-after-a-timeout), checking that a retry creates only missing records |

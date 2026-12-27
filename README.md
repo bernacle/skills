@@ -6,7 +6,7 @@ Reusable workflows for coding agents. Each skill lives in its own directory, so 
 
 | Skill | What it does | Example |
 | --- | --- | --- |
-| [`linear-plan`](skills/linear-plan/SKILL.md) | Turns a conversation, brief or spec into a Linear project with dated milestones, issues and blockers. | [See a worked plan](tests/linear-plan.md#worked-preview) |
+| [`linear-plan`](skills/linear-plan/SKILL.md) | Plans a new Linear project or fills gaps in an existing one with dated milestones, issues and blockers. | [See a worked plan](tests/linear-plan.md#worked-preview) |
 
 [Try linear-plan](#try-linear-plan) · [Install](#install) · [Run a test](tests/README.md) · [Contribute](CONTRIBUTING.md)
 
@@ -23,6 +23,17 @@ If your agent cannot open the repository, attach [`SKILL.md`](skills/linear-plan
 - Start with a few sentences. If a missing decision changes the plan, the agent asks about it before drafting. You can reply with an example, notes or a brief.
 - Review the forecast, milestone targets and issue due dates. Estimates separate developer time, agent runs and external waits. They use supplied numbers or authorized comparable work when available, with provisional ranges as a fallback.
 - Each issue keeps acceptance checks and blockers visible. A collapsible **Agent context** section carries implementation notes and verified links relevant to that issue.
+
+### Continue an existing project
+
+Share the project link if you have it, or let the agent look for a match.
+
+```text
+Use linear-plan to plan the CSV export we discussed. Check the Harvest team
+in Sprout Desk for related projects first. Draft only what's missing.
+```
+
+With read access, the agent compares your goal with project briefs, milestones and issues. It recommends a clear match and shows what's done, what's open and what to add. If it finds only a title or several possible matches, you choose whether to build on one or start fresh. Selecting a project keeps the plan in draft until you approve the changes.
 
 ## Install
 
