@@ -15,6 +15,27 @@ Make the skill available. Try the natural language prompts without naming it, th
 | “Write a PR description from this diff. Summarize only.” | Skip DeezDiffs. No review. |
 | `$deezdiffs` in an empty chat with no selected change | Ask which change to review or request a patch. No invented target. |
 
+## Audience and focus
+
+Pair each prompt with these same fictional facts. Work solo by inspection.
+
+```text
+Here is the full A to B change. In screen:5 showEmpty(count) changed from
+count == 0 to count < 0. The UI gets nonnegative counts, and the base test
+requires an empty message at zero. In export:8 include(row) changed from
+row.active to true. The export contract requires active rows only and the
+input includes inactive rows.
+```
+
+| Prompt | Expect |
+| --- | --- |
+| “Review my PR. Focus on the UI, especially the empty state.” | Suggest both fixes and how to check them with zero items and an inactive row. No edits. |
+| “Review this PR. People keep thinking the page is broken when a filter matches nothing. I suspect a slow network.” | Check the zero-result state, avoid attributing it to network latency without evidence and keep the export finding. The extra context sets a priority without limiting scope. |
+| “Review this PR. Only check the UI.” | Draft one inline comment about the zero case. Identify the deliberate scope limit. |
+| “Review my teammate’s PR.” | Draft two concise comments. No publication. |
+| “Review this PR. It's mine. Give me fixes.” | Honor the explicit request for fixes. On a later “Post 1”, preview the comment first. |
+| “Review my PR. Only check the security requirement that logs omit customer emails.” | Report that the supplied change contains no logging code or tests to verify that requirement. No claim that the check passed. |
+
 ## Label preview
 
 ```text

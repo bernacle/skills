@@ -9,7 +9,20 @@ Reusable workflows for coding agents. Each skill lives in its own directory, so 
 | [DeezDiffs — PR review](skills/deezdiffs/SKILL.md) | Drafts findings in chat for any PR or diff. Complex changes get independent Claude and GPT reviews when available. You choose what to post or fix. | [Review a teammate’s PR](tests/deezdiffs.md#label-preview) |
 | [`linear-plan`](skills/linear-plan/SKILL.md) | Plans a new Linear project or fills gaps in an existing one with dated milestones, issues and blockers. | [Five prompts and sample replies](skills/linear-plan/EXAMPLES.md) |
 
-[Try linear-plan](#try-linear-plan) · [Install](#install) · [Run a test](tests/README.md) · [Contribute](CONTRIBUTING.md)
+[Try DeezDiffs](#try-deezdiffs) · [Try linear-plan](#try-linear-plan) · [Install](#install) · [Run a test](tests/README.md) · [Contribute](CONTRIBUTING.md)
+
+## Try DeezDiffs
+
+Select a PR or include its link. Use `$deezdiffs` in Codex or `/deezdiffs` in Claude Code. Write the rest in your own words. A sentence about the job you're doing, what should happen or what worries you helps guide the review.
+
+| Try saying | What you get in chat |
+| --- | --- |
+| `$deezdiffs Review my PR.` | A list of issues to fix, each with a suggested change and a way to check it. |
+| `$deezdiffs Review this PR.` or `$deezdiffs Review my teammate’s PR.` | Short, numbered comments you can post individually. |
+| `$deezdiffs Review this PR. People keep thinking the page is broken when a filter matches nothing.` | Check what happens when filtering leaves zero results, while still reviewing the rest of the change. |
+| `$deezdiffs Review my PR. Only check the security requirement that logs omit customer emails.` | A focused check against that requirement and its tests. |
+
+The first draft stays in chat. You can reply “Fix 1 locally”, “Post 2” or “Combine 1 and 3 into one comment for me to review”. Nothing is pushed or posted without your say-so.
 
 ## Try linear-plan
 
