@@ -6,6 +6,7 @@ Reusable workflows for coding agents. Each skill lives in its own directory, so 
 
 | Skill | What it does | Examples |
 | --- | --- | --- |
+| [DeezDiffs — PR review](skills/deezdiffs/SKILL.md) | Drafts findings in chat for any PR or diff. Complex changes get independent Claude and GPT reviews when available. You choose what to post or fix. | [Review a teammate’s PR](tests/deezdiffs.md#label-preview) |
 | [`linear-plan`](skills/linear-plan/SKILL.md) | Plans a new Linear project or fills gaps in an existing one with dated milestones, issues and blockers. | [Five prompts and sample replies](skills/linear-plan/EXAMPLES.md) |
 
 [Try linear-plan](#try-linear-plan) · [Install](#install) · [Run a test](tests/README.md) · [Contribute](CONTRIBUTING.md)
@@ -45,6 +46,8 @@ With Node.js and the [skills CLI](https://github.com/vercel-labs/skills), run th
 ```sh
 npx skills add bernacle/skills --skill linear-plan --agent codex claude-code --project
 ```
+
+For DeezDiffs, replace `linear-plan` with `deezdiffs` in the command above and paths below. Invoke it with `$deezdiffs` in Codex or `/deezdiffs` in Claude Code.
 
 To try a local checkout before publishing changes, replace `bernacle/skills` with the absolute path to that checkout. For live edits, symlink the checkout's `skills/linear-plan` directory to an unused destination below. Other Agent Skills clients can load the same folder.
 
