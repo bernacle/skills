@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeezDiffs — PR review"
+  short_description: "Find bugs in any PR and choose which comments to post"
+  default_prompt: "Use $deezdiffs to review this PR for bugs and keep the findings in chat."
